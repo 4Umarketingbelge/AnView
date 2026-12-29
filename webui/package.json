@@ -1,0 +1,12 @@
+{
+  "name": "anview-webui",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@noble/ciphers": "2.5.0",
+    "@noble/hashes": "2.5.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

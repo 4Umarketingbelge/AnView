@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>AnView</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#131820">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%23ffb54a'/%3E%3Cpath d='M15 10l20 16-9 1.500 5 9.500-4.500 2.300-5-9.600-6.500 6.300z' fill='%23131820'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<main id="home">
+  <header><h1>AnView</h1><p id="sub">Экран и мышь твоего ПК на телефоне</p></header>
+  <p id="err" role="alert" hidden></p>
+  <section id="pcs"></section>
+  <section id="appcard" hidden>
+    <b>Приложение удобнее браузера</b>
+    <p>Полный экран, телефон не гаснет, ПК находится сам.</p>
+    <a class="btn main" id="apk" href="/AnView.apk">Скачать приложение</a>
+    <button class="btn" id="openapp">Уже установил, открыть в нём</button>
+  </section>
+  <details id="manual">
+    <summary>Подключить по коду</summary>
+    <label id="hostl">Адрес ПК<input id="host" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="192.168.0.10:47800"></label>
+    <label>Код из окна AnView<input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX"></label>
+    <button class="btn main" id="go">Подключиться</button>
+  </details>
+</main>
+
+<div id="sess" hidden>
+  <div id="view">
+    <canvas id="cv" width="16" height="9"></canvas>
+    <div id="cur"></div>
+    <div id="note" hidden></div>
+    <div id="tip" hidden></div>
+    <button id="unhide" aria-label="Показать панель" hidden></button>
+  </div>
+  <div id="mb" hidden><button data-b="0">Левая</button><button data-b="1">Правая</button></div>
+  <div id="keys" hidden></div>
+  <nav id="bar"></nav>
+  <textarea id="kb" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Ввод текста на ПК"></textarea>
+  <div id="shade" hidden></div>
+  <div id="sheet" hidden></div>
+</div>
+<script>/*JS*/</script>
+</body>
+</html>

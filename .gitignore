@@ -1,0 +1,7 @@
+dist/
+web/
+node_modules/
+*.syso
+*.p12
+*.jks
+*.keystore
