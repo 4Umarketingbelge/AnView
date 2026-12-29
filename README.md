@@ -4,7 +4,9 @@
 
 ![Приложение AnView на телефоне](docs/screens.jpg)
 
-**[Скачать последнюю версию](https://github.com/4Umarketingbelge/AnView/releases/latest)**
+**[Скачать AnView.exe для Windows](https://github.com/4Umarketingbelge/AnView/raw/main/download/AnView.exe)** · [AnView.apk для Android отдельно](https://github.com/4Umarketingbelge/AnView/raw/main/download/AnView.apk)
+
+Приложение для телефона уже есть внутри `AnView.exe`, отдельно его качать не обязательно. Нужен Android 7.0 или новее. Контрольные суммы лежат в [download](download).
 
 ## Как начать
 
