@@ -76,4 +76,4 @@ sh build.sh   # результат в dist/
 
 ## Лицензия
 
-[MIT](LICENSE). У библиотек в `third_party/` свои лицензии, они лежат рядом с кодом.
+[MIT](LICENSE) © 2026 Andrei Pilinoha. У библиотек в `third_party/` свои лицензии, они лежат рядом с кодом.
